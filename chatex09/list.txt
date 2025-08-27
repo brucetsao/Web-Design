@@ -1,0 +1,15 @@
+/website
+   |-- index.html        (主頁)
+   |-- pages/
+        |-- work1_math.html
+        |-- work1_chinese.html
+        |-- work1_english.html
+        |-- work2_math.html
+        |-- work2_chinese.html
+        |-- work2_english.html
+        |-- work3_math.html
+        |-- work3_chinese.html
+        |-- work3_english.html
+   |-- style.css
+   |-- script.js
+   |-- images/header.jpg

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>主頁</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <img src="header.jpg" alt="Header Image">
+    </header>
+    <nav>
+        <ul>
+            <li>工作一
+                <ul>
+                    <li onclick="loadPage('work1_chinese.html')">國文</li>
+                    <li onclick="loadPage('work1_math.html')">數學</li>
+                    <li onclick="loadPage('work1_english.html')">英文</li>
+                </ul>
+            </li>
+            <li>工作二
+                <ul>
+                    <li onclick="loadPage('work2_social.html')">社會</li>
+                    <li onclick="loadPage('work2_geo.html')">地理</li>
+                    <li onclick="loadPage('work2_citizen.html')">公民數養</li>
+                </ul>
+            </li>
+            <li>工作三
+                <ul>
+                    <li onclick="loadPage('work3_python.html')">Python</li>
+                    <li onclick="loadPage('work3_java.html')">Java</li>
+                    <li onclick="loadPage('work3_cpp.html')">C++</li>
+                </ul>
+            </li>
+            <li>工作四
+                <ul>
+                    <li onclick="loadPage('work4_html.html')">HTML</li>
+                    <li onclick="loadPage('work4_php.html')">PHP</li>
+                    <li onclick="loadPage('work4_js.html')">Javascript</li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <iframe id="content-frame" src=""></iframe>
+    <footer>
+        <p>All CopyRight Reserved by BruceTsao | 地址: 臺中市沙鹿區臺灣大道7段200號</p>
+    </footer>
+</body>
+</html>
